@@ -1,0 +1,31 @@
+{
+  "cursor.cpp.disabledLanguages": [
+    "css",
+    "dockerfile",
+    "dotenv",
+    "html",
+    "ignore",
+    "javascript",
+    "javascriptreact",
+    "json",
+    "jsonc",
+    "markdown",
+    "plaintext",
+    "properties",
+    "scss",
+    "scminput",
+    "shellscript",
+    "typescript",
+    "typescriptreact",
+    "xml",
+    "yaml"
+  ],
+  "editor.inlineSuggest.enabled": false,
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+}
