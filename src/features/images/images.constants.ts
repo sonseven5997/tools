@@ -1,0 +1,9 @@
+export const MAX_UPLOAD_BYTES = 15 * 1024 * 1024; // 15MB
+export const MAX_OUTPUT_BYTES = 1 * 1024 * 1024;
+export const DEFAULT_MAX_QUALITY = 80;
+export const MIN_QUALITY = 20;
+export const QUALITY_STEP = 10;
+export const MAX_RESIZE_SCALE = 0.9;
+export const MIN_RESIZE_SCALE = 0.1;
+export const SCALE_STEP = 0.1;
+export const ALLOWED_FORMATS = ['jpeg', 'png', 'webp'];
